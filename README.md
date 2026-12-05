@@ -48,6 +48,8 @@ status: one more episode, then I commit
 </td>
 <td width="50%" valign="top">
 
+<a href="https://github.com/RandomZeleff/findx"><img src="assets/findx.png" width="40" align="left" alt="FindX" /></a>
+
 **[FindX](https://github.com/RandomZeleff/findx)**<br/>
 <sub>A game launcher for PC.</sub>
 

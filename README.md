@@ -1,35 +1,38 @@
+<a href="https://anilist.co/anime/30"><img src="https://s4.anilist.co/file/anilistcdn/media/anime/banner/30-gEMoHHIqxDgN.jpg" width="100%" alt="Neon Genesis Evangelion" /></a>
+
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d0014,100:4b1d7a&height=170&section=header&text=Zeleff_&fontSize=56&fontColor=c9b6ff&fontAlignY=38&desc=%E3%82%BC%E3%83%AC%E3%83%95%20%C2%B7%20developer%20from%20R%C3%A9union%20Island&descSize=15&descAlignY=60&descColor=8f7bb3&animation=fadeIn" width="100%" />
+# Zeleff_
 
-<img src="https://readme-typing-svg.demolab.com?font=Noto+Sans+JP&weight=500&size=18&duration=3000&pause=1200&color=C9B6FF&center=true&vCenter=true&width=520&lines=Building+apps+for+anime+fans;Desktop+%C2%B7+Web+%C2%B7+Mobile;Just+one+more+episode+before+I+commit..." alt="Building apps for anime fans" />
+<sub>ゼレフ &nbsp;·&nbsp; developer from Réunion Island &nbsp;·&nbsp; building apps for anime fans</sub>
 
 </div>
 
-### 〔 About 〕 <sub>自己紹介</sub>
+<br/>
+
+#### <code>EPISODE 01</code> &nbsp;Who's this guy?
 
 <table>
 <tr>
-<td width="200" align="center" valign="middle">
-<img src="https://media.giphy.com/media/SdBCTQOuO2AlZYX3sM/giphy.gif" width="180" alt="anime" />
+<td width="190" align="center" valign="middle">
+<img src="https://media.giphy.com/media/SdBCTQOuO2AlZYX3sM/giphy.gif" width="170" alt="Rei" />
 </td>
 <td valign="middle">
 
-```ts
-const zeleff = {
-  class:    "Developer",
-  origin:   "Réunion Island 🌋",
-  skills:   ["TypeScript", "React", "Electron", "Capacitor", "Supabase"],
-  quest:    "Nartya",
-  status:   "watching anime between builds",
-};
+```yaml
+name:   Zeleff_
+from:   Réunion Island 🌋
+role:   desktop · web · mobile dev
+weapon: TypeScript
+quest:  Nartya
+status: one more episode, then I commit
 ```
 
 </td>
 </tr>
 </table>
 
-### 〔 Projects 〕 <sub>プロジェクト</sub>
+#### <code>EPISODE 02</code> &nbsp;What I'm building
 
 <table>
 <tr>
@@ -54,16 +57,31 @@ const zeleff = {
 </tr>
 </table>
 
-### 〔 Arsenal 〕 <sub>武器</sub>
+#### <code>EPISODE 03</code> &nbsp;Equipment
 
 <img src="https://skillicons.dev/icons?i=ts,react,vite,tailwind,nodejs,supabase,postgres,electron,git,linux&theme=dark&perline=10" />
+
+#### <code>EPISODE 04</code> &nbsp;Comfort shelf
+
+<p>
+<a href="https://anilist.co/anime/30"><img src="https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx30-AI1zr74Dh4ye.jpg" width="15%" alt="Neon Genesis Evangelion" /></a>
+<a href="https://anilist.co/anime/339"><img src="https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx339-xF2wp1NQuQ4r.png" width="15%" alt="Serial Experiments Lain" /></a>
+<a href="https://anilist.co/anime/43"><img src="https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx43-Y6EjeEMM14dj.png" width="15%" alt="Ghost in the Shell" /></a>
+<a href="https://anilist.co/anime/1"><img src="https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx1-GCsPm7waJ4kS.png" width="15%" alt="Cowboy Bebop" /></a>
+<a href="https://anilist.co/anime/47"><img src="https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx47-4CR68arv452h.jpg" width="15%" alt="Akira" /></a>
+<a href="https://anilist.co/anime/120377"><img src="https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx120377-ayZPoxiWt4Li.jpg" width="15%" alt="Cyberpunk: Edgerunners" /></a>
+</p>
 
 <br/>
 
 <div align="center">
 
-<sub>「 逃げちゃダメだ 」 — I mustn't run away. (from my bugs)</sub>
+<sub><b>Next time:</b> Nartya, next update. Don't miss it.</sub>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:4b1d7a,100:0d0014&height=90&section=footer" width="100%" />
+<br/><br/>
+
+<a href="https://anilist.co/anime/32"><img src="https://s4.anilist.co/file/anilistcdn/media/anime/banner/n32-BH9yHJBQqeOa.jpg" width="100%" alt="The End of Evangelion" /></a>
+
+<sub>「 逃げちゃダメだ 」 — I mustn't run away. (from my bugs)</sub>
 
 </div>
